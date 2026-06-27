@@ -99,7 +99,7 @@ if data_loaded:
                 st.write("No matches found.")
 
         st.divider()
-        st.caption("Made by Umra · JCET · 2026")
+        st.caption("Made by UmraJamadar · 2026")
 
     # ── Main Content ──────────────────────────────────────────────────────────
     col1, col2 = st.columns([2, 1])

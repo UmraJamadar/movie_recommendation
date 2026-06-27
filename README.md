@@ -1,8 +1,8 @@
-# 🎬 Movie Recommender System
+#  Movie Recommender System
 
 A collaborative filtering-based movie recommendation system built with Python, scikit-learn, and Streamlit.
 
-## 🚀 Features
+##  Features
 
 - **Item-Item Collaborative Filtering** using Cosine Similarity
 - **Live Search** — search movies by partial title
@@ -11,7 +11,7 @@ A collaborative filtering-based movie recommendation system built with Python, s
 - **Top Rated Movies** panel
 - Auto-downloads the MovieLens dataset on first run
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
@@ -20,7 +20,7 @@ A collaborative filtering-based movie recommendation system built with Python, s
 | Data | MovieLens Small Dataset (~100K ratings) |
 | Language | Python 3.10+ |
 
-## 📦 Installation & Run
+##  Installation & Run
 
 ```bash
 # 1. Clone the repo
@@ -36,7 +36,7 @@ streamlit run app.py
 
 The dataset (~6MB) will be downloaded automatically on first run.
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 movie-recommender/
@@ -49,17 +49,15 @@ movie-recommender/
     └── ratings.csv
 ```
 
-## 🧠 How It Works
+##  How It Works
 
 1. **Load Data** — MovieLens dataset (9,000+ movies, 100K+ ratings)
 2. **Build Matrix** — User × Movie rating pivot table
 3. **Compute Similarity** — Cosine similarity between all movie pairs
 4. **Recommend** — For any movie, return top-N most similar movies
 
-## 👤 Author
+##  Author
 
-**Umra** · Computer Science Engineering (Data Science & ML)  
+**UmraJamadar** · Computer Science Engineering (Data Science & ML)  
 Jain College of Engineering & Technology, Hubballi · Batch 2023–2027
 
----
-*Built as part of portfolio projects in ML & Data Science*
